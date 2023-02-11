@@ -1,21 +1,4 @@
-Welcome to the Html-is-Css wiki!
+                                                   Welcome to the Html-is-Css wiki!
   
 
-Page-web
-
-
-
-
-
-
-Page-Pagina Inicial
-
-
-
-
-Page-Programação 
-
-
-
-
-Page-
+  1. I'll put here how the pages of what was programmed in html and css look like.
