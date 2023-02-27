@@ -4,12 +4,18 @@
 
 
 Link
-[https://br.pinterest.com/tassianamilka/html-is-css/]
 
-URL
+[https://br.pinterest.com/tassianamilka/]
 
-(https://br.pinterest.com/tassianamilka/html-is-css/)
 
+
+URL 
+
+(https://br.pinterest.com/tassianamilka/)
+
+
+
+location in Paste Html is Css, subpaste name Website in channel Youtube.
 
 
 
