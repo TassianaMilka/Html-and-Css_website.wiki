@@ -11,7 +11,7 @@ URL
 
 
 
-location in Paste Html is Css, subpaste name Website in channel Youtube.
+Location in Paste Html is Css, subpaste name Website in channel Youtube.
 
 
 
